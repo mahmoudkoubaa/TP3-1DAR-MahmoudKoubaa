@@ -1,0 +1,32 @@
+############################################
+# Fichiers Java compilés
+############################################
+*.class
+
+# Dossiers potentiels de build / output
+/bin/
+/build/
+/out/
+/target/
+
+############################################
+# VS Code (fichiers et dossiers locaux)
+############################################
+.vscode/
+
+############################################
+# Fichiers système inutiles (Windows, macOS)
+############################################
+Thumbs.db
+.DS_Store
+
+############################################
+# Archives / sauvegardes temporaires
+############################################
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.bak
+*.tmp
